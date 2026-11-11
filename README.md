@@ -15,15 +15,17 @@ Stone Oven is a free, plain-HTML website for a pizzeria. Open `index.html` and i
 - **Hero** — a photo of the wood fire, the opening days, and two calls to action
 - **Specials** — three seasonal pizzas with price and tag
 - **Menu** — three tabs (Pizzas, Starters, Drinks) with prices and dietary tags (vegan, spicy, chef's pick, new), plus the allergen note
+- **Allergens** — a "Contains" line on every menu item and special, from `contains` in `menu.ts` (the nine US major allergens, with coconut as its own flag), and an allergy notice in the footer of every page (`ALLERGY_NOTICE` in `notes.ts`)
+- **Pizza sizes** — a table of inches, slices, serves and price (`pizzaSizes` in `menu.ts`) and a gluten-free crust line that says how the crust is made
 - **Menu page** — the whole menu on one printable page
-- **Order online** — a call-to-action band with a phone number
+- **Order online** — a call-to-action band with a phone number, a static order cut-off line, and one link-out button per ordering mode (pickup, delivery)
 - **Hours** — a weekly table with the closed day marked
 - **Our story** — the owner's story and a photo of a Margherita
 - **Location** — address, directions link, phone, email, transit and parking notes, social links
 - **Journal** — three posts and their pages
 - **Contact** — a plain form that opens the visitor's email app (no back end)
 - **Photo credits** — footer block, removable once you swap the photos
-- **Schema.org JSON-LD** — `Restaurant`, `Menu` and the owner
+- **Schema.org JSON-LD** — `Restaurant` (opening hours read from `hours.ts`), `Menu` with every section and item read from `menu.ts`, and the owner
 - Self-hosted fonts, no trackers, no analytics, no external scripts.
 - Works from `file://` and from any host or sub-folder: every link is relative.
 
@@ -57,11 +59,11 @@ It is a folder of static files, so any static host works.
 
 ## Measured scores
 
-Lighthouse mobile, this folder served as static files, median of three runs (2 November 2026):
+Lighthouse mobile, this folder served as static files, median of three runs (11 November 2026):
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---:|---:|---:|---:|
-| Home | 96 | 100 | 100 | 100 |
+| Home | 97 | 100 | 100 | 100 |
 | Menu | 100 | 100 | 100 | 100 |
 | Journal | 93 | 100 | 100 | 100 |
 | Contact | 100 | 100 | 100 | 100 |
